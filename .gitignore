@@ -1,0 +1,9 @@
+# Google OAuth credentials
+google-config.php
+
+# Environment secrets
+.env
+.env.*
+
+# Local database backups
+*.sql
