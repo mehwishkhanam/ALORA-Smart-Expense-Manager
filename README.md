@@ -9,7 +9,7 @@ A web-based personal finance management system built using PHP and MySQL that he
 ![Income](screenshots/Income.png)
 
 ### Expenses
-![Expenses](screenshots/Expenses.png)
+![Expenses](screenshots/Expense.png)
 
 ### Budget
 ![Budget](screenshots/Budget.png)
