@@ -3,7 +3,7 @@ A web-based personal finance management system built using PHP and MySQL that he
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/user dashboard.png)
+![Dashboard](screenshots/userdashboard.png)
 
 ### Income
 ![Income](screenshots/Income.png)
@@ -21,4 +21,4 @@ A web-based personal finance management system built using PHP and MySQL that he
 ![Reports](screenshots/Reports.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/Admin dashboard.png)
+![Admin Dashboard](screenshots/Admindashboard.png)
