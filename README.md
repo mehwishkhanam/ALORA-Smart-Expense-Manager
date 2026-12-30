@@ -34,3 +34,23 @@ A web-based personal finance management system built using PHP and MySQL that he
 - JavaScript
 - Google OAuth
 - XAMPP
+
+## Features
+
+### User Features
+- User registration and login
+- Google authentication
+- Income and expense tracking
+- Category management
+- Budget management
+- Savings goals tracking
+- Financial reports and insights
+- Profile management
+- Guest login
+
+### Admin Features
+- Admin login and registration
+- User management
+- Category management
+- Admin dashboard
+- Report generation
