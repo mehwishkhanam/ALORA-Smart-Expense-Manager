@@ -24,3 +24,13 @@ A web-based personal finance management system built using PHP and MySQL that he
 ### Admin Dashboard
 
 ![Admin Dashboard](<screenshots/Admin dashboard.png>)
+
+## Technologies Used
+
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Google OAuth
+- XAMPP
